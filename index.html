@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Box · Exclusive Event Planning &amp; Decor · Maldives</title>
+  <meta name="description" content="Mood Box is an exclusive event planning & decor studio in the Maldives — chrome installations, neon &amp; balloon walls, 3D visualization and full event production. Some moments deserve a room of their own." />
+  <meta name="theme-color" content="#0B0710" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/logo.png" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mood Box · Exclusive Event Planning &amp; Decor" />
+  <meta property="og:description" content="Maldives event planning &amp; decor studio — chrome installations, neon &amp; balloon walls, 3D concept design. Some moments deserve a room of their own." />
+  <meta property="og:image" content="assets/gallery/chrome-wall.jpg" />
+  <meta property="og:locale" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mood Box · Exclusive Event Planning &amp; Decor" />
+  <meta name="twitter:description" content="Maldives event planning &amp; decor studio. Some moments deserve a room of their own." />
+  <meta name="twitter:image" content="assets/gallery/chrome-wall.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ===== Background light-field (orbs + grain) ===== -->
+  <div class="lightfield" aria-hidden="true">
+    <span class="orb orb--coral"></span>
+    <span class="orb orb--magenta"></span>
+    <span class="orb orb--violet"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="brand" href="#hero" aria-label="Mood Box home">
+        <span class="brand__orb">
+          <img src="assets/logo.png" alt="Mood Box logo" width="48" height="48" />
+        </span>
+        <span class="brand__name">Mood Box</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#services" data-spy="services">Services</a>
+        <a href="#gallery" data-spy="gallery">Gallery</a>
+        <a href="#why" data-spy="why">Why Us</a>
+        <a href="#contact" data-spy="contact">Contact</a>
+      </nav>
+
+      <a class="btn btn--quote nav__cta" href="#contact">Get a Quote</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== Mobile menu panel ===== -->
+  <div class="mobile-scrim" id="mobileScrim" hidden></div>
+  <aside class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation" aria-hidden="true">
+    <nav class="mobile-menu__links" aria-label="Mobile">
+      <a href="#services" style="--i:1">Services</a>
+      <a href="#gallery" style="--i:2">Gallery</a>
+      <a href="#why" style="--i:3">Why Us</a>
+      <a href="#contact" style="--i:4">Contact</a>
+      <a class="btn btn--quote mobile-menu__cta" href="#contact" style="--i:5">Get a Quote</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__grid container">
+        <!-- Photo plate (mobile-first: appears above text) -->
+        <div class="hero__media reveal">
+          <figure class="plate plate--hero">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/chrome-wall.jpg" alt="Silver chrome mirror-ball wall installation in a daylit residence with an elegant staircase behind it" width="800" height="1000" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--magenta" aria-hidden="true"></span>
+              <span class="chip__label">Chrome Mirror Wall · Private Residence</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- Text column -->
+        <div class="hero__copy">
+          <p class="eyebrow reveal">Maldives · Event Planning &amp; Decor Studio</p>
+          <h1 class="hero__title reveal">Some moments deserve a <span class="accent">room</span> of their own.</h1>
+          <p class="hero__deck reveal">
+            <span class="hero__deck-1">Exclusive &amp; Personalized Event Planning &amp; Decor</span>
+            <span class="hero__deck-2">3D Visualization &amp; Concept Designs</span>
+          </p>
+          <div class="hero__cta reveal">
+            <a class="btn btn--primary" href="#contact">Plan my event</a>
+            <a class="btn btn--ghost" href="#gallery">See our work <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#services" aria-label="Scroll to services">
+        <span class="scroll-cue__text">scroll</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ===== ROOM 01 · SERVICES ===== -->
+    <section class="room" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="room__head reveal">
+          <p class="room__num"><span class="num">01</span> <span class="room__slash">/</span> SERVICES</p>
+          <h2 class="room__title" id="services-title">Everything a celebration needs, under one studio.</h2>
+          <p class="room__lead">From the first concept sketch to the final balloon, we plan, design and build the whole moment.</p>
+        </header>
+
+        <div class="services">
+          <article class="card service reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path class="draw" d="M10 16h28M10 24h28M10 32h18" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/><rect class="draw" x="6" y="8" width="36" height="32" rx="6" stroke="url(#g1)" stroke-width="2.5"/></svg>
+            </div>
+            <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>Event Planning</h3>
+            <p class="service__text">Timelines, vendors, logistics and run-sheets handled end to end, so the day feels effortless.</p>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path class="draw" d="M24 6c5 7 11 11 11 19a11 11 0 1 1-22 0c0-8 6-12 11-19Z" stroke="url(#g1)" stroke-width="2.5" stroke-linejoin="round"/><path class="draw" d="M24 36c-3 0-6-2-6-6" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>Decor &amp; Styling</h3>
+            <p class="service__text">Palettes, textures, florals and table-scapes styled into one cohesive, photogenic mood.</p>
+          </article>
+
+          <!-- FEATURE card (spans 2 cols) -->
+          <article class="card service service--feature reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service--feature__body">
+              <div class="service__icon" aria-hidden="true">
+                <svg viewBox="0 0 48 48" fill="none"><path class="draw" d="M24 6 8 15v18l16 9 16-9V15L24 6Z" stroke="url(#g1)" stroke-width="2.5" stroke-linejoin="round"/><path class="draw" d="M8 15l16 9 16-9M24 24v18" stroke="url(#g1)" stroke-width="2.5" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>3D Visualization &amp; Concept Designs</h3>
+              <p class="service__text">See your event before it exists. We render true-to-scale 3D concepts so you can approve every angle, colour and light with total confidence.</p>
+              <p class="service__tag">Our signature step</p>
+            </div>
+            <figure class="plate plate--inset">
+              <span class="plate__seam" aria-hidden="true"></span>
+              <div class="plate__frame">
+                <img src="assets/gallery/neon-bouquet.jpg" loading="lazy" alt="Pink neon Happy Birthday sign on a shimmering pink sequin wall with a wrapped flower bouquet" width="800" height="600" />
+              </div>
+              <figcaption class="chip">
+                <span class="chip__dot chip__dot--violet" aria-hidden="true"></span>
+                <span class="chip__label">Neon Bouquet · Recent Build</span>
+              </figcaption>
+            </figure>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><circle class="draw" cx="24" cy="20" r="13" stroke="url(#g1)" stroke-width="2.5"/><path class="draw" d="M24 33v6m-4 3h8" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/><circle class="draw" cx="24" cy="20" r="5" stroke="url(#g1)" stroke-width="2.5"/></svg>
+            </div>
+            <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>Neon &amp; Balloon Installations</h3>
+            <p class="service__text">Custom neon scripts, mirror-balls and sculpted balloon walls engineered to glow on camera.</p>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><rect class="draw" x="7" y="9" width="34" height="26" rx="4" stroke="url(#g1)" stroke-width="2.5"/><path class="draw" d="M7 27l9-8 7 6 6-5 12 9M18 39h12" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>Themed Backdrops &amp; Walls</h3>
+            <p class="service__text">Statement walls and backdrops built to a brief — sequin, chrome, floral or fully bespoke.</p>
+          </article>
+
+          <article class="card service reveal">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="service__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path class="draw" d="M24 4l4.5 9.5L39 15l-7.5 7L33 32l-9-4.5L15 32l1.5-10L9 15l10.5-1.5L24 4Z" stroke="url(#g1)" stroke-width="2.5" stroke-linejoin="round"/><path class="draw" d="M24 32v12M16 44h16" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="service__title"><span class="bullet" aria-hidden="true"></span>Full Event Production</h3>
+            <p class="service__text">Lighting, sound, staging and on-the-day crew — the whole production, managed by one team.</p>
+          </article>
+        </div>
+      </div>
+
+      <!-- shared SVG gradient defs -->
+      <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FF6B3D"/>
+            <stop offset="50%" stop-color="#FF2E9F"/>
+            <stop offset="100%" stop-color="#A855F7"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="beat reveal" aria-hidden="true"><span class="beat__seam"></span></div>
+    </section>
+
+    <!-- ===== ROOM 02 · GALLERY ===== -->
+    <section class="room" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="room__head reveal">
+          <p class="room__num"><span class="num">02</span> <span class="room__slash">/</span> GALLERY</p>
+          <h2 class="room__title" id="gallery-title">Real rooms we&rsquo;ve made unforgettable.</h2>
+          <p class="room__lead">Every image below is the studio&rsquo;s own work. Tap any plate to view it full-size.</p>
+        </header>
+
+        <div class="masonry">
+          <figure class="plate plate--tall gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/chrome-wall.jpg"
+                  data-caption="Chrome Mirror Wall · Private Residence"
+                  aria-label="View larger: Chrome Mirror Wall, Private Residence">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/chrome-wall.jpg" loading="lazy" alt="Silver chrome mirror-ball wall installation in daylight with an elegant staircase" width="800" height="1050" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--magenta" aria-hidden="true"></span>
+              <span class="chip__label">Chrome Mirror Wall · Private Residence</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate--medium gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/glam-guests.jpg"
+                  data-caption="Pink Disco Wall · Guest Moment"
+                  aria-label="View larger: Pink Disco Wall, guest moment">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/glam-guests.jpg" loading="lazy" alt="Two women in glamorous red and black dresses posing in front of a pink disco-ball balloon wall" width="800" height="900" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--coral" aria-hidden="true"></span>
+              <span class="chip__label">Pink Disco Wall · Guest Moment</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate--tall gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/pink-birthday.jpg"
+                  data-caption="Magenta Balloon Wall · Milestone Birthday"
+                  aria-label="View larger: Magenta Balloon Wall, milestone birthday">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/pink-birthday.jpg" loading="lazy" alt="Magenta metallic balloon and sphere wall with a pink neon Happy Birthday script and a giant number nine" width="800" height="1050" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--violet" aria-hidden="true"></span>
+              <span class="chip__label">Magenta Balloon Wall · Milestone Birthday</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate--medium gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/moody-balloons.jpg"
+                  data-caption="Moody Sphere Wall · Evening Soirée"
+                  aria-label="View larger: Moody Sphere Wall, evening soirée">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/moody-balloons.jpg" loading="lazy" alt="Dark moody deep-pink and burgundy balloon-sphere wall lit for an evening event" width="800" height="900" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--magenta" aria-hidden="true"></span>
+              <span class="chip__label">Moody Sphere Wall · Evening Soir&eacute;e</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate--tall gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/chrome-portrait.jpg"
+                  data-caption="Chrome Wall · Guest Portrait"
+                  aria-label="View larger: Chrome Wall, guest portrait">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/chrome-portrait.jpg" loading="lazy" alt="A guest in a black dress posing in front of the silver chrome mirror-ball wall" width="800" height="1050" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--coral" aria-hidden="true"></span>
+              <span class="chip__label">Chrome Wall · Guest Portrait</span>
+            </figcaption>
+          </figure>
+
+          <figure class="plate plate--anchor gallery-item reveal" tabindex="0" role="button"
+                  data-full="assets/gallery/neon-bouquet.jpg"
+                  data-caption="Neon Bouquet · Sequin Backdrop"
+                  aria-label="View larger: Neon Bouquet, sequin backdrop">
+            <span class="plate__seam" aria-hidden="true"></span>
+            <div class="plate__frame">
+              <img src="assets/gallery/neon-bouquet.jpg" loading="lazy" alt="Pink neon Happy Birthday sign on a shimmering pink sequin wall with a wrapped flower bouquet" width="800" height="760" />
+            </div>
+            <figcaption class="chip">
+              <span class="chip__dot chip__dot--violet" aria-hidden="true"></span>
+              <span class="chip__label">Neon Bouquet · Sequin Backdrop</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="beat reveal" aria-hidden="true"><span class="beat__seam"></span></div>
+    </section>
+
+    <!-- ===== ROOM 03 · PROCESS ===== -->
+    <section class="room" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="room__head reveal">
+          <p class="room__num"><span class="num">03</span> <span class="room__slash">/</span> PROCESS</p>
+          <h2 class="room__title" id="process-title">Four steps from idea to celebration.</h2>
+          <p class="room__lead">A calm, considered path — you always know exactly what happens next.</p>
+        </header>
+
+        <ol class="timeline reveal" aria-label="Our process">
+          <li class="timeline__line" aria-hidden="true"><span class="timeline__fill"></span></li>
+
+          <li class="step">
+            <span class="step__node" aria-hidden="true"><span class="step__num">1</span></span>
+            <h3 class="step__title">Concept</h3>
+            <p class="step__text">We listen to your story, set the mood and shape a creative direction.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"><span class="step__num">2</span></span>
+            <h3 class="step__title">3D Visualization</h3>
+            <p class="step__text">A true-to-scale render so you approve the look before we build a thing.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"><span class="step__num">3</span></span>
+            <h3 class="step__title">Styling &amp; Build</h3>
+            <p class="step__text">Our crew installs every detail — walls, neon, florals and finishing touches.</p>
+          </li>
+          <li class="step">
+            <span class="step__node" aria-hidden="true"><span class="step__num">4</span></span>
+            <h3 class="step__title">Celebrate</h3>
+            <p class="step__text">You walk in, everyone gasps, and we keep the day running on cue.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="beat reveal" aria-hidden="true"><span class="beat__seam"></span></div>
+    </section>
+
+    <!-- ===== ROOM 04 · WHY MOOD BOX ===== -->
+    <section class="room" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="room__head reveal">
+          <p class="room__num"><span class="num">04</span> <span class="room__slash">/</span> WHY MOOD BOX</p>
+          <h2 class="room__title" id="why-title">Designed to be felt, built to be flawless.</h2>
+        </header>
+
+        <div class="why">
+          <ul class="why__props reveal">
+            <li>
+              <span class="bullet" aria-hidden="true"></span>
+              <div>
+                <h3>One studio, one point of contact</h3>
+                <p>Planning, design and production all live under one roof — no chasing five vendors.</p>
+              </div>
+            </li>
+            <li>
+              <span class="bullet" aria-hidden="true"></span>
+              <div>
+                <h3>You see it before you book it</h3>
+                <p>Our 3D concept renders mean zero surprises and total confidence on the day.</p>
+              </div>
+            </li>
+            <li>
+              <span class="bullet" aria-hidden="true"></span>
+              <div>
+                <h3>Built for the camera &amp; the room</h3>
+                <p>Installations are engineered to look incredible in person and on every feed.</p>
+              </div>
+            </li>
+            <li>
+              <span class="bullet" aria-hidden="true"></span>
+              <div>
+                <h3>Exclusive &amp; personalized</h3>
+                <p>Every Mood Box is bespoke — no two rooms we build are ever the same.</p>
+              </div>
+            </li>
+          </ul>
+
+          <div class="stats card reveal" role="group" aria-label="Studio highlights">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="stat">
+              <span class="stat__num" data-count="120" data-suffix="+">0</span>
+              <span class="stat__label">Events Styled</span>
+            </div>
+            <span class="stats__divider" aria-hidden="true"></span>
+            <div class="stat">
+              <span class="stat__num" data-count="95" data-suffix="+">0</span>
+              <span class="stat__label">Happy Clients</span>
+            </div>
+            <span class="stats__divider" aria-hidden="true"></span>
+            <div class="stat">
+              <span class="stat__num" data-count="60" data-suffix="+">0</span>
+              <span class="stat__label">Custom Concepts</span>
+            </div>
+            <p class="stats__note">Illustrative figures for this mockup.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="beat reveal" aria-hidden="true"><span class="beat__seam"></span></div>
+    </section>
+
+    <!-- ===== ROOM 05 · CONTACT ===== -->
+    <section class="room" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="room__head reveal">
+          <p class="room__num"><span class="num">05</span> <span class="room__slash">/</span> CONTACT</p>
+          <h2 class="room__title" id="contact-title">Let&rsquo;s plan your room.</h2>
+          <p class="room__lead">Tell us about your event and we&rsquo;ll be in touch on WhatsApp with ideas and a quote.</p>
+        </header>
+
+        <div class="contact">
+          <!-- Form -->
+          <form class="contact__form card reveal" id="bookingForm" novalidate>
+            <span class="card__seam" aria-hidden="true"></span>
+
+            <div class="field">
+              <label for="f-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" required autocomplete="name" placeholder="Your name" aria-describedby="err-name" />
+              <p class="field__err" id="err-name" aria-live="polite"></p>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+960 …" aria-describedby="err-phone" />
+                <p class="field__err" id="err-phone" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" name="email" type="email" required autocomplete="email" placeholder="you@email.com" aria-describedby="err-email" />
+                <p class="field__err" id="err-email" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-type">Event type <span class="req" aria-hidden="true">*</span></label>
+                <select id="f-type" name="eventType" required aria-describedby="err-type">
+                  <option value="" disabled selected>Choose one…</option>
+                  <option>Birthday</option>
+                  <option>Wedding</option>
+                  <option>Corporate</option>
+                  <option>Baby Shower / Gender Reveal</option>
+                  <option>Other</option>
+                </select>
+                <p class="field__err" id="err-type" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="f-date">Event date <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-date" name="eventDate" type="date" required aria-describedby="err-date" />
+                <p class="field__err" id="err-date" aria-live="polite"></p>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-guests">Estimated guests</label>
+                <input id="f-guests" name="guests" type="number" min="1" inputmode="numeric" placeholder="e.g. 80" />
+              </div>
+              <div class="field">
+                <label for="f-budget">Budget range <span class="opt">(optional)</span></label>
+                <select id="f-budget" name="budget">
+                  <option value="" disabled selected>Select…</option>
+                  <option>Under MVR 10,000</option>
+                  <option>MVR 10,000 – 25,000</option>
+                  <option>MVR 25,000 – 50,000</option>
+                  <option>MVR 50,000+</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-vision">Tell us your vision <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-vision" name="vision" rows="4" required placeholder="Colours, theme, mood, must-haves…" aria-describedby="err-vision"></textarea>
+              <p class="field__err" id="err-vision" aria-live="polite"></p>
+            </div>
+
+            <button class="btn btn--primary submit" id="submitBtn" type="submit">
+              <span class="submit__label">Send my enquiry</span>
+              <svg class="submit__check" viewBox="0 0 32 32" aria-hidden="true"><path d="M7 16.5l6 6 12-13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="form__hint">This is a mockup — no message is actually sent.</p>
+          </form>
+
+          <!-- Contact card -->
+          <aside class="contact__card card reveal" aria-label="Contact details">
+            <span class="card__seam" aria-hidden="true"></span>
+            <div class="contact__bg" aria-hidden="true">
+              <img src="assets/gallery/moody-balloons.jpg" loading="lazy" alt="" width="800" height="900" />
+            </div>
+            <div class="contact__card-inner">
+              <h3>Talk to the studio</h3>
+              <p class="contact__note">Prefer a chat? Reach us directly — we usually reply within a few hours.</p>
+
+              <a class="contact__line" href="tel:+9607930766">
+                <span class="contact__ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 005 5L16 13l5 2v3a2 2 0 01-2 2A16 16 0 014 5a2 2 0 012-2Z" stroke="url(#g1)" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+                <span><span class="contact__k">Call us</span><span class="contact__v">+960 7930766</span></span>
+              </a>
+
+              <a class="btn btn--wa" href="https://wa.me/9607930766" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 00-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1012 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.2.4-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2.3.1 1.8.9 2.1 1 .3.2.5.2.6.4.1.2.1.8-.1 1.4Z"/></svg>
+                WhatsApp us
+              </a>
+
+              <a class="contact__line" href="#" aria-label="Instagram (placeholder)">
+                <span class="contact__ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="url(#g1)" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="url(#g1)" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="#FF2E9F"/></svg>
+                </span>
+                <span><span class="contact__k">Follow</span><span class="contact__v">@moodbox</span></span>
+              </a>
+
+              <p class="contact__loc">Based in the Maldives · Available for island &amp; resort events.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="brand" href="#hero" aria-label="Mood Box home">
+          <span class="brand__orb">
+            <img src="assets/logo.png" alt="Mood Box logo" width="40" height="40" />
+          </span>
+          <span class="brand__name">Mood Box</span>
+        </a>
+        <p class="footer__tag">Exclusive &amp; personalized event planning &amp; decor — Maldives.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#process">Process</a>
+        <a href="#why">Why Us</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer__contact">
+        <a href="tel:+9607930766">+960 7930766</a>
+        <a href="https://wa.me/9607930766" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="#" aria-label="Instagram (placeholder)">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__base">
+      <p>&copy; Mood Box 2026. All rights reserved.</p>
+      <p class="footer__credit">Mockup by Dheemi</p>
+    </div>
+  </footer>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
+    <button class="lightbox__close" id="lbClose" aria-label="Close viewer">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous image">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </button>
+    <figure class="lightbox__fig" id="lbFig">
+      <img class="lightbox__img" id="lbImg" src="" alt="" />
+      <figcaption class="lightbox__cap" id="lbCap"></figcaption>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next image">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+    </button>
+  </div>
+
+  <!-- ===== TOAST =====
+       Stays in the DOM (not [hidden]) so the aria-live region is present in the
+       a11y tree; the message text is set by JS at success time so the change is
+       announced. Visibility is driven by the .show class, not the hidden attr. -->
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <span class="toast__dot" aria-hidden="true"></span>
+    <span class="toast__msg" id="toastMsg"></span>
+  </div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
